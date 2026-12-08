@@ -23,7 +23,7 @@ I build working software products by directing AI (Claude Code), and I test them
 | [llm-fact-check](https://github.com/truthislam/llm-fact-check) | Checks an AI summary against its source. Catches the error the usual "is every number in the source?" check misses: a parser that drops minus signs, so a summary says "every group improved" when 9 of 21 got worse. 16 tests, with a control test. |
 | [no-double-charge](https://github.com/truthislam/no-double-charge) | A checkout that never charges a card twice, even when the payment reply is lost and the customer re-types the card. Chaos test over 300 orders: a naive checkout double-charges 96, this one 0. 14 tests, zero dependencies. |
 | [ssrf-safe-scanner](https://github.com/truthislam/ssrf-safe-scanner) | Fetches any public page without letting the URL reach a private network. 58 attack tests, zero dependencies. Closed 3 security gaps I found in my own earlier scanner. |
-| [passkey-vault](https://github.com/truthislam/passkey-vault) | Encrypted storage keyed by a passkey. The server only ever sees ciphertext. 19 tests. |
+| [passkey-vault](https://github.com/truthislam/passkey-vault) | Encrypted storage keyed by a passkey. The server only ever sees ciphertext. 22 tests. [Live demo](https://passkey-vault.odbaweb.workers.dev) |
 | [outreach-engine](https://github.com/truthislam/outreach-engine) | Sends email at 9:00 local time across four US time zones, including the weeks when the server's and US daylight saving times don't line up. Includes a sending ramp, bounce parsing and follow-ups. |
 | [form-lead-router](https://github.com/truthislam/form-lead-router) | The lead router behind the Gemini Accounting site: website form → ClickUp task, with email follow-up. |
 
